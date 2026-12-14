@@ -56,6 +56,17 @@ That string was confirmed from `navigator.userAgent` inside the page on every on
 
 Each replacement below was loaded and measured today; see the table at the end.
 
+**Decided 14 December 2026.** Where a replacement is named below, that URL is the
+final choice: MetKids → `metmuseum.org/learn/kids-and-families` (the Tate
+alternative is not needed), Youngzine → `sciencejournalforkids.org`,
+Wonderopolis → `thekidshouldseethis.com`, National Gallery Kids →
+`nga.gov/educational-resources`. DK Find Out, Nickelodeon, Nick Jr and Cartoon
+Network have no kid-facing page left to link to, so they stay retired.
+**Nothing is applied in the app yet:** Sophos carries no destination list — the
+start page is one search pill, and `Sources/` holds no site table — so these
+swaps land when such a list is added. The one open question is the child-mode
+decision at the end of this section.
+
 - [ ] **MetKids** (`metkids.metmuseum.org`, DNS no longer resolves) → **`metmuseum.org/learn/kids-and-families`** (2,014 chars) or **`tate.org.uk/kids`** (1,744 chars, cookie banner first).
 - [ ] **Youngzine** (`youngzine.org`, connection timeout, 0 bytes) → **`sciencejournalforkids.org`** (4,518 chars).
 - [ ] **Wonderopolis** (`wonderopolis.org` closed; redirects to a Families Learning closure post) → **`thekidshouldseethis.com`** (4,490 chars).
